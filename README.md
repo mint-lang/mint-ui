@@ -27,7 +27,7 @@ add `mint-ui` to the `mint.json` file as a dependency:
 "dependencies": {
   "mint-ui": {
     "repository": "https://github.com/mint-lang/mint-ui",
-    "constraint": "8.0.0 <= v < 9.0.0"
+    "constraint": "12.0.0 <= v < 13.0.0"
   }
 }
 ```
@@ -39,16 +39,16 @@ $ mint install
 Mint - Installing dependencies
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ⚙ Constructing dependency tree...
-  ✔ Cloned mint-ui (https://github.com/mint-lang/mint-ui)
-  ✔ Cloned mint-color (https://github.com/mint-lang/mint-color)
+  ✔ Cloned mint-ui (https://github.com/mint-lang/mint-ui.git)
+  ✔ Cloned mint-color (https://github.com/mint-lang/mint-color.git)
 
 ⚙ Resolving dependency tree...
-  ◈ mint-ui ➔ 8.0.0
-  ◈ mint-color ➔ 0.9.0
+  ◈ mint-ui ➔ 12.0.0
+  ◈ mint-color ➔ 0.12.0
 
 ⚙ Copying packages...
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-All done in 2.387s!"
+All done in 280.318ms!
 ```
 
 ## Documentation
